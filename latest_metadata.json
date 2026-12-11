@@ -1,13 +1,17 @@
 {
-  "t0": "2026-12-11T00:00:00Z",
-  "published_at_utc": "2026-12-11T05:16:45Z",
+  "t0": "2026-12-11T12:00:00Z",
+  "published_at_utc": "2026-12-11T12:07:10Z",
   "status": "PASS",
   "mode": "windsight",
   "run_type": "scheduled_issuance",
-  "forecast_sha256": "969fbf665b08dbe0e5071a198858d9d374ea707f95ab7005de7ad06591c8484b",
+  "forecast_sha256": "7ef0dd7d71e184e4247246ebc2538b1e5a9373894bc2fa99d2615d595e193268",
   "image_id": "sha256:c4aa199bf166807ec72d2d2fa55d4ea307710f34d25378a850e94dcb11174414",
   "submission_zip_sha256": "351f18ee75ab508b198f85f90e846fdc8a7478bce68d907e6d63236d4c722d38",
-  "forecast_file": "20261211T000000Z.json",
-  "wsaplus_hux_file": "wsaplus_hux_20261211T000000Z.json",
-  "wsaplus_hux_sha256": "d4c568f3a291f228c0eabc2e52d55b918fa43cd539b87eab26b92792037d12f3"
+  "forecast_file": "20261211T120000Z.json",
+  "wsaplus_hux_file": "wsaplus_hux_20261211T120000Z.json",
+  "wsaplus_hux_sha256": "8fb77deebdc83f298f9d2e5f03c3bcd48a91ed87f403883d65709e54fb790105",
+  "swpc_file": "swpc/20261211T120000Z.json",
+  "swpc_sha256": "d7bd65cd78a1b2ee135c07ee424eddb8de5230b37a81806a656a6d62579a986c",
+  "swpc_captured_at_utc": "2026-12-11T12:05:07Z",
+  "swpc_capture_type": "near_issuance"
 }
