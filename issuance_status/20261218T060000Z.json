@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "t0": "2026-12-18T06:00:00Z",
-  "checked_at_utc": "2026-12-18T06:07:07Z",
+  "checked_at_utc": "2026-12-18T08:07:10Z",
   "status": "FAIL",
   "mode": "outage-wsa-backbone",
   "reason_code": "source_unavailable",
