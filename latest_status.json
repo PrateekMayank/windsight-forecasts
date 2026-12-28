@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "t0": "2026-12-28T06:00:00Z",
-  "checked_at_utc": "2026-12-28T06:07:11Z",
+  "t0": "2026-12-28T12:00:00Z",
+  "checked_at_utc": "2026-12-28T12:07:11Z",
   "status": "PASS",
   "mode": "windsight",
   "reason_code": null,
