@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "latest_windsight": {
-    "t0": "2026-12-30T06:00:00Z",
+    "t0": "2026-12-30T12:00:00Z",
     "forecast_file": "latest.json",
     "metadata_file": "latest_metadata.json",
-    "sha256": "f653d5f35e3d470e9670c3b8970eaeb1bf73b796bfc8e5e05cfae5a659e28935"
+    "sha256": "d47bc177e6c425526b6863d0f6788c7b99ff1c4c5a6fd793d8ba05e782bcda0b"
   },
   "latest_wsa_hux": {
-    "t0": "2026-12-30T06:00:00Z",
-    "file": "wsaplus_hux/20261230T060000Z.json",
-    "sha256": "4315c68c8ae144a820f672cdd6fb007f861d8bde51ae66e9ef83d03f499e8d02"
+    "t0": "2026-12-30T12:00:00Z",
+    "file": "wsaplus_hux/20261230T120000Z.json",
+    "sha256": "95fd9289e416545c5e94358c8d107a0e89d7e58fb50a765e2ac1805616043a93"
   },
   "latest_swpc": {
-    "t0": "2026-12-30T06:00:00Z",
-    "file": "swpc/20261230T060000Z.json",
-    "sha256": "e5fa67d65441aea5e67c53e621e43dbc83aa2fcc592d30655515921f620acc87"
+    "t0": "2026-12-30T12:00:00Z",
+    "file": "swpc/20261230T120000Z.json",
+    "sha256": "05ae13c2fc578367ba70b8ebc8bea15cff1099d6c769433781a45e9267e37c8b"
   },
   "latest_issuance_status": {
-    "t0": "2026-12-30T06:00:00Z",
-    "file": "issuance_status/20261230T060000Z.json",
-    "sha256": "9371ce450ba106df4392dac54b8805321049b09f0b69dd35ffb1615e4e73bcba"
+    "t0": "2026-12-30T12:00:00Z",
+    "file": "issuance_status/20261230T120000Z.json",
+    "sha256": "a784b42e81002e73972ef3a96d76b3addafee5187375754f2458e9d239872fc4"
   }
 }
