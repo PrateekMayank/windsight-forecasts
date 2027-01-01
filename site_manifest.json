@@ -7,18 +7,18 @@
     "sha256": "1fbfcd20c1534b48a59bc12f70a1f0d5b5bbe455ebba14e29f643ae5516be66c"
   },
   "latest_wsa_hux": {
-    "t0": "2027-01-01T00:00:00Z",
-    "file": "wsaplus_hux_fallback/20270101T000000Z.json",
-    "sha256": "0cc30a0070a83e34cf22cb38a772d18b7e4d9fb1eb410466b6dba67856bda6b2"
+    "t0": "2027-01-01T06:00:00Z",
+    "file": "wsaplus_hux_fallback/20270101T060000Z.json",
+    "sha256": "e07edeac5e6b5485822af6df66ebcfe5bc863d05d12b6f2dfc4b73790c02dcb4"
   },
   "latest_swpc": {
-    "t0": "2027-01-01T00:00:00Z",
-    "file": "swpc/20270101T000000Z.json",
-    "sha256": "8ac0dc58ded0e05c7718dc17f95122870501c22c5d37ac013b6d8a489751088b"
+    "t0": "2027-01-01T06:00:00Z",
+    "file": "swpc/20270101T060000Z.json",
+    "sha256": "98344463fc552f42c86725c095ad3f3e3005a479bc90bbd230504a524ab16962"
   },
   "latest_issuance_status": {
-    "t0": "2027-01-01T00:00:00Z",
-    "file": "issuance_status/20270101T000000Z.json",
-    "sha256": "33d112792146b17a817d469fb400d85b55cd866867c81b9736c61d5f4ec41d43"
+    "t0": "2027-01-01T06:00:00Z",
+    "file": "issuance_status/20270101T060000Z.json",
+    "sha256": "082ef9b00199c77998a78590e179c89ff13645e2090c510f9f1cee720e979b9e"
   }
 }
