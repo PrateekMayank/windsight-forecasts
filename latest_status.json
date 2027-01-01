@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "t0": "2027-01-01T06:00:00Z",
-  "checked_at_utc": "2027-01-01T08:13:49Z",
-  "status": "FAIL",
-  "mode": "outage-wsa-backbone",
-  "reason_code": "source_unavailable",
-  "website_ace_source_sha256": "5161400b0555cfc4c8a690891868b0d7d72155d35c1919ad723aa71b81df17d3"
+  "checked_at_utc": "2027-01-01T08:21:02Z",
+  "status": "PASS",
+  "mode": "windsight",
+  "reason_code": null,
+  "website_ace_source_sha256": "7d095902f528fef4b3f767c5ed43e86dbc7141be75598ff01958e7cf6a5232dc"
 }
