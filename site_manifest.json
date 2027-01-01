@@ -19,6 +19,6 @@
   "latest_issuance_status": {
     "t0": "2027-01-01T00:00:00Z",
     "file": "issuance_status/20270101T000000Z.json",
-    "sha256": "6aa9d874b07976ae0faf7ef379b80f5a819f3eff4a49daeb521f96678e76e4bb"
+    "sha256": "e132ab9d5003b850caf807784527057ae92e6f9483e449f30052008c93e47e5c"
   }
 }
